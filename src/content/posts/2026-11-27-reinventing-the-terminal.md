@@ -7,9 +7,7 @@ categories:
 - Uncategorized
 ---
 
-I've had this longing for a few specific features for my terminal for a long time but despite the plethora of options available, no existing terminal app that I've come across supports them. So I decided to do something about it.
-
-Here are some ideas I'm playing with. I've doing my best to use this terminal for everything so I can really assess if these ideas carry their weight or not.
+I've had this longing for a few specific features for my terminal for a long time but despite the plethora of options available, no existing terminal app that I've come across supports them. So I decided to do something about it. The result is [NewTerm](https://github.com/cbeust/new-term).
 
 # Introducing NewTerm
 
@@ -73,4 +71,4 @@ File types supported: pictures, text files, and directories (when you click on a
 
 It's fun to explore all these ideas and trying to figure out if they work as well in practice as in theory, so I'm going to keep playing with them, tune them, and experiment with more ways to reinvent the terminal.
 
-If you have any suggestions, please <a href="mailto:cbeust@gmail.com">send them my way!</a>.
+If you have any suggestions, please <a href="mailto:cbeust@gmail.com">send them my way</a> or [file a feature request](https://github.com/cbeust/new-term/issues)!.
