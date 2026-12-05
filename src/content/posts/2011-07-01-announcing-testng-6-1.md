@@ -3,12 +3,10 @@ title: Announcing TestNG 6.1
 date: '2011-07-01T10:17:04'
 slug: announcing-testng-6-1
 categories:
-- General
 - Java
 - TestNG
 tags:
 - Java
-- General
 - testng
 - testing
 - release-notes

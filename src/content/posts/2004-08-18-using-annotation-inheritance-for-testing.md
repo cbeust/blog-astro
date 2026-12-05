@@ -3,12 +3,10 @@ title: Using annotation inheritance for testing
 date: '2004-08-18T09:41:45'
 slug: using-annotation-inheritance-for-testing
 categories:
-- General
 - Java
 - TestNG
 tags:
 - Java
-- General
 - testng
 - testing
 comments:

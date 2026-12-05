@@ -3,12 +3,10 @@ title: YAML, the forgotten victim of the format wars
 date: '2010-08-15T19:29:10'
 slug: yaml-the-forgotten-victim-of-the-format-wars
 categories:
-- General
 - Java
 - TestNG
 tags:
 - Java
-- General
 - testng
 - testing
 comments:

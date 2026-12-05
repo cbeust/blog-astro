@@ -3,12 +3,10 @@ title: 'TestNG and Guice: a marriage made in heaven'
 date: '2010-12-10T19:20:30'
 slug: testng-and-guice-a-marriage-made-in-heaven
 categories:
-- General
 - Java
 - TestNG
 tags:
 - Java
-- General
 - testng
 - testing
 comments:

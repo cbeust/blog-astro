@@ -3,12 +3,10 @@ title: Better mock testing with TestNG
 date: '2010-03-23T13:12:03'
 slug: better-mock-testing-with-testng
 categories:
-- General
 - Java
 - TestNG
 tags:
 - Java
-- General
 - testng
 - testing
 comments:
