@@ -5,6 +5,10 @@ slug: the-kobalt-diaries-testing
 categories:
 - Kobalt
 - Kotlin
+tags:
+- Kobalt
+- Kotlin
+- testing
 ---
 
 [Kobalt](/kobalt) automatically detects how to run your tests based on the test dependencies that you declared: 

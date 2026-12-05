@@ -4,6 +4,10 @@ date: '2006-02-08T12:48:12'
 slug: distributed-testng
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 4802
   author: Andrew GJ Fung

@@ -5,6 +5,10 @@ slug: one-click-test-conversions
 categories:
 - Java
 - TestNG
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 8705
   author: Frank Bolander

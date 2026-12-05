@@ -4,6 +4,11 @@ date: '2007-06-14T06:40:31'
 slug: announcing-testng-5-6
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
+- release-notes
 comments:
 - id: 6779
   author: Andres Almiray

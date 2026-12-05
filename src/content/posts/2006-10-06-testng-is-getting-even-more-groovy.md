@@ -4,6 +4,10 @@ date: '2006-10-06T08:34:46'
 slug: testng-is-getting-even-more-groovy
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 6030
   author: Manuel Palacio

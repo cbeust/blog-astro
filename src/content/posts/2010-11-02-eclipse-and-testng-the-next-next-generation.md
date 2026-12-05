@@ -4,6 +4,10 @@ date: '2010-11-02T18:39:10'
 slug: eclipse-and-testng-the-next-next-generation
 categories:
 - General
+tags:
+- General
+- testng
+- testing
 comments:
 - id: 8489
   author: Mohamed Mansour

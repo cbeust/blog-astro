@@ -4,6 +4,11 @@ date: '2005-07-05T11:19:35'
 slug: announcing-testng-2-4
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
+- release-notes
 comments:
 - id: 3822
   author: Wim

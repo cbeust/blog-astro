@@ -4,6 +4,10 @@ date: '2005-03-29T19:19:55'
 slug: testng-eclipse-plug-in-update-site
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 3311
   author: Ruslan Zenin

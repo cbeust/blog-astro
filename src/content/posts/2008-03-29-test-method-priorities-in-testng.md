@@ -5,7 +5,9 @@ slug: test-method-priorities-in-testng
 categories:
 - Java
 tags:
+- Java
 - testng
+- testing
 comments:
 - id: 7185
   author: Rafael Naufal

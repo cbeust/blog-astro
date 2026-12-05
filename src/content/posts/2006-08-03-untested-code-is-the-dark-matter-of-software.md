@@ -4,6 +4,9 @@ date: '2006-08-03T09:19:20'
 slug: untested-code-is-the-dark-matter-of-software
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 5814
   author: Tim

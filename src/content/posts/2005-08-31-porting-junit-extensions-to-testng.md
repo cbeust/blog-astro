@@ -4,6 +4,10 @@ date: '2005-08-31T14:33:36'
 slug: porting-junit-extensions-to-testng
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 4182
   author: Robert Watkins

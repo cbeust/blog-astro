@@ -4,6 +4,11 @@ date: '2005-08-08T06:46:37'
 slug: announcing-testng-2-5
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
+- release-notes
 comments:
 - id: 4119
   author: Shitasam Suitam

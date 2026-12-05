@@ -4,6 +4,10 @@ date: '2010-12-10T19:20:30'
 slug: testng-and-guice-a-marriage-made-in-heaven
 categories:
 - General
+tags:
+- General
+- testng
+- testing
 comments:
 - id: 8555
   author: Georg

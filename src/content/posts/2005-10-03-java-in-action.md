@@ -4,6 +4,10 @@ date: '2005-10-03T08:01:28'
 slug: java-in-action
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 4281
   author: Ed Burns

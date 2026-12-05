@@ -4,6 +4,10 @@ date: '2006-01-15T18:15:27'
 slug: testng-at-javaone
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 4712
   author: Jesse Wilson

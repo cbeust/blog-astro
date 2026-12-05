@@ -4,6 +4,10 @@ date: '2010-08-15T19:29:10'
 slug: yaml-the-forgotten-victim-of-the-format-wars
 categories:
 - General
+tags:
+- General
+- testng
+- testing
 comments:
 - id: 8378
   author: Herv??

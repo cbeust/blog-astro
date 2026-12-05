@@ -4,6 +4,10 @@ date: '2005-06-21T07:15:14'
 slug: new-home-for-testng
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 ---
 
 By popular demand, TestNG has a new home:  [ http://testng.org](http://testng.org).

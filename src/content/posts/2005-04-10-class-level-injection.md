@@ -4,6 +4,10 @@ date: '2005-04-10T11:08:38'
 slug: class-level-injection
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 3372
   author: Tiago Silveira

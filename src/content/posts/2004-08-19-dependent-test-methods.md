@@ -4,6 +4,10 @@ date: '2004-08-19T10:57:25'
 slug: dependent-test-methods
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 2206
   author: Christian Murphy

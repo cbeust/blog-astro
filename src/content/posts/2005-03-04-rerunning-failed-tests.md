@@ -4,6 +4,10 @@ date: '2005-03-04T12:33:31'
 slug: rerunning-failed-tests
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 3240
   author: Bob McWhirter

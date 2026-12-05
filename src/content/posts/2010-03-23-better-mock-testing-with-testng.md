@@ -5,7 +5,9 @@ slug: better-mock-testing-with-testng
 categories:
 - General
 tags:
+- General
 - testng
+- testing
 comments:
 - id: 8088
   author: Swetty

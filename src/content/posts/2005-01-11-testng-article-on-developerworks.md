@@ -4,6 +4,10 @@ date: '2005-01-11T06:28:24'
 slug: testng-article-on-developerworks
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 2964
   author: Filippo Diotalevi

@@ -5,6 +5,11 @@ slug: ushering-testng-into-the-new-year
 categories:
 - Java
 - TestNG
+tags:
+- Java
+- testng
+- testing
+- release-notes
 comments:
 - id: 9407
   author: Jeevan

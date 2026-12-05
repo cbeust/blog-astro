@@ -4,6 +4,11 @@ date: '2006-10-30T08:01:00'
 slug: announcing-testng-5-3
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
+- release-notes
 comments:
 - id: 6102
   author: rb

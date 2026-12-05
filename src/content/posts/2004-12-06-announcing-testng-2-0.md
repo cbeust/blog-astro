@@ -4,6 +4,11 @@ date: '2004-12-06T08:31:36'
 slug: announcing-testng-2-0
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
+- release-notes
 comments:
 - id: 2903
   author: Daniel Grenner

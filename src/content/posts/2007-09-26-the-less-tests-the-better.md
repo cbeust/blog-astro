@@ -4,6 +4,9 @@ date: '2007-09-26T10:02:53'
 slug: the-less-tests-the-better
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 6927
   author: Sony Mathew

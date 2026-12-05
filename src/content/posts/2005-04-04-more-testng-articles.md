@@ -4,6 +4,10 @@ date: '2005-04-04T10:09:10'
 slug: more-testng-articles
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 3358
   author: Thierry

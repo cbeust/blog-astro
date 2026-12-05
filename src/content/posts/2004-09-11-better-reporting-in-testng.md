@@ -4,6 +4,10 @@ date: '2004-09-11T19:10:03'
 slug: better-reporting-in-testng
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 2310
   author: benb

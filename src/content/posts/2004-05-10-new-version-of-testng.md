@@ -4,6 +4,11 @@ date: '2004-05-10T22:38:12'
 slug: new-version-of-testng
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
+- release-notes
 comments:
 - id: 1607
   author: ''

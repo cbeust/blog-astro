@@ -4,6 +4,10 @@ date: '2004-09-27T13:32:16'
 slug: testngs-factory
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 2532
   author: rob

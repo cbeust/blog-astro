@@ -4,6 +4,11 @@ date: '2004-09-01T18:42:56'
 slug: announcing-testng-1-0
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
+- release-notes
 comments:
 - id: 2299
   author: Euxx

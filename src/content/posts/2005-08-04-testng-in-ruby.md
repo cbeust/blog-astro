@@ -4,6 +4,10 @@ date: '2005-08-04T09:10:49'
 slug: testng-in-ruby
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 4112
   author: John Rogers

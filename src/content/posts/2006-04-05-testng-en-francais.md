@@ -4,6 +4,10 @@ date: '2006-04-05T09:42:43'
 slug: testng-en-francais
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 5068
   author: Thierry Janaudy

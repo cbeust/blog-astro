@@ -4,6 +4,10 @@ date: '2009-06-25T09:24:43'
 slug: soft-asserts
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 7783
   author: Sumit

@@ -4,6 +4,9 @@ date: '2009-11-15T13:33:27'
 slug: supporting-unit-testing-natively-in-programming-languages-follow-up
 categories:
 - General
+tags:
+- General
+- testing
 comments:
 - id: 7952
   author: Sakuraba

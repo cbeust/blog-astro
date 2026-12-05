@@ -5,6 +5,11 @@ slug: announcing-testng-6-0
 categories:
 - Java
 - TestNG
+tags:
+- Java
+- testng
+- testing
+- release-notes
 comments:
 - id: 8867
   author: Mohamed Mansour

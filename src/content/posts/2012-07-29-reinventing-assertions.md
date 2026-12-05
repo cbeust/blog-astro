@@ -4,6 +4,10 @@ date: '2012-07-29T20:16:13'
 slug: reinventing-assertions
 categories:
 - General
+tags:
+- General
+- testng
+- testing
 comments:
 - id: 9517
   author: Oleg

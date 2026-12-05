@@ -4,6 +4,11 @@ date: '2009-04-09T13:09:44'
 slug: announcing-testng-5-9
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
+- release-notes
 comments:
 - id: 7743
   author: Dmitriy Volk

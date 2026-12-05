@@ -4,6 +4,9 @@ date: '2004-01-28T10:01:32'
 slug: dont-call-super
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 1054
   author: Howard M. Lewis Ship

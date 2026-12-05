@@ -4,6 +4,10 @@ date: '2011-01-19T10:19:22'
 slug: testing-to-the-speed-of-light
 categories:
 - General
+tags:
+- General
+- testng
+- testing
 comments:
 - id: 8757
   author: Elliotte Rusty Harold

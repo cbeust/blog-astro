@@ -5,7 +5,9 @@ slug: more-on-multithreaded-topological-sorting-2
 categories:
 - Java
 tags:
+- Java
 - testng
+- testing
 comments:
 - id: 7972
   author: Nish

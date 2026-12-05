@@ -4,6 +4,11 @@ date: '2005-02-09T08:12:21'
 slug: announcing-testng-2-1
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
+- release-notes
 comments:
 - id: 3100
   author: Ruslan Zenin

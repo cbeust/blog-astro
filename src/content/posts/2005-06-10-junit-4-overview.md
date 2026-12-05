@@ -4,6 +4,10 @@ date: '2005-06-10T14:31:33'
 slug: junit-4-overview
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 3770
   author: Dion Almaer

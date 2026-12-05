@@ -4,6 +4,10 @@ date: '2005-07-18T07:01:03'
 slug: testing-private-methods-you-bet
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 3840
   author: Andrew Fung

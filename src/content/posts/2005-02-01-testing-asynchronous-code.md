@@ -3,7 +3,11 @@ title: Testing asynchronous code
 date: '2005-02-01T22:44:41'
 slug: testing-asynchronous-code
 categories:
-- Uncategorized
+- Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 3075
   author: Bob Lee

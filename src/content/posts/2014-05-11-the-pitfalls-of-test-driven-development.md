@@ -4,6 +4,9 @@ date: '2014-05-11T07:42:15'
 slug: the-pitfalls-of-test-driven-development
 categories:
 - General
+tags:
+- General
+- testing
 comments:
 - id: 9796
   author: Guillaume Laurent

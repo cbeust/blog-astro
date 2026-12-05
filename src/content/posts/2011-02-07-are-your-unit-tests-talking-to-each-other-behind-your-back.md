@@ -4,6 +4,10 @@ date: '2011-02-07T12:11:57'
 slug: are-your-unit-tests-talking-to-each-other-behind-your-back
 categories:
 - General
+tags:
+- General
+- testng
+- testing
 comments:
 - id: 8764
   author: Tweets that mention Are your unit tests talking to each other behind your back? ?? Otaku, Cedric's blog -- Topsy.com

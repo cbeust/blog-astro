@@ -4,6 +4,9 @@ date: '2007-04-20T10:39:29'
 slug: unit-or-functional
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 6639
   author: Phil

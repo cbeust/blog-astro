@@ -4,6 +4,10 @@ date: '2007-03-15T12:24:08'
 slug: designing-for-testability
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 6574
   author: Mark Derricutt

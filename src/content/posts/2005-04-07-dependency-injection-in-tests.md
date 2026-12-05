@@ -4,6 +4,10 @@ date: '2005-04-07T10:25:33'
 slug: dependency-injection-in-tests
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 3364
   author: Emmanuel Pirsch

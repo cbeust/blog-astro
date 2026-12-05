@@ -4,6 +4,11 @@ date: '2010-08-05T08:41:23'
 slug: announcing-testng-5-13-1
 categories:
 - General
+tags:
+- General
+- testng
+- testing
+- release-notes
 comments:
 - id: 8359
   author: Christophe Vanfleteren

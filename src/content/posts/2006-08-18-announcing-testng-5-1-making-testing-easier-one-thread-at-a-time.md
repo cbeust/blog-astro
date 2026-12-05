@@ -4,6 +4,11 @@ date: '2006-08-18T09:38:19'
 slug: announcing-testng-5-1-making-testing-easier-one-thread-at-a-time
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
+- release-notes
 comments:
 - id: 5867
   author: Alexandru Popescu

@@ -4,6 +4,10 @@ date: '2011-04-04T08:57:32'
 slug: testng-news
 categories:
 - General
+tags:
+- General
+- testng
+- testing
 comments:
 - id: 8901
   author: Dominic Mitchell

@@ -4,6 +4,10 @@ date: '2010-12-17T12:24:13'
 slug: developing-in-the-meta
 categories:
 - General
+tags:
+- General
+- testng
+- testing
 comments:
 - id: 8616
   author: Manfred Moser

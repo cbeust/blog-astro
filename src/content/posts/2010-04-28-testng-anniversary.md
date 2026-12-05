@@ -5,7 +5,9 @@ slug: testng-anniversary
 categories:
 - General
 tags:
+- General
 - testng
+- testing
 comments:
 - id: 8156
   author: Nabeel Ali Memon

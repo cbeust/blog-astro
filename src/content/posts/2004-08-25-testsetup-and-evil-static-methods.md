@@ -4,6 +4,9 @@ date: '2004-08-25T14:18:08'
 slug: testsetup-and-evil-static-methods
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 2263
   author: Matt Raible

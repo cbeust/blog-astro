@@ -4,6 +4,10 @@ date: '2004-08-27T13:46:19'
 slug: more-on-junit-and-multiple-instantiations
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 2285
   author: Roger Rustin

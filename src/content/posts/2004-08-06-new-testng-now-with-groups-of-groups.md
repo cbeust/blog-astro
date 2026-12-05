@@ -4,6 +4,11 @@ date: '2004-08-06T13:16:03'
 slug: new-testng-now-with-groups-of-groups
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
+- release-notes
 ---
 
 I have just released TestNG 0.9.  Among the new features, the most interesting one is "groups of groups".  I'll quote the documentation directly:

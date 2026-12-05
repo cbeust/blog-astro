@@ -4,6 +4,9 @@ date: '2006-06-07T09:27:46'
 slug: agile-people-still-dont-get-it
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 5413
   author: Sam

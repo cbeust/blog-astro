@@ -4,6 +4,10 @@ date: '2005-07-22T06:51:33'
 slug: announcing-the-testng-intellij-plug-in
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 3875
   author: Marc Logemann

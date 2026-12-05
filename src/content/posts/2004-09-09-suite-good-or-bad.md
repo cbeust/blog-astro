@@ -4,6 +4,10 @@ date: '2004-09-09T10:41:39'
 slug: suite-good-or-bad
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
 comments:
 - id: 2301
   author: jc

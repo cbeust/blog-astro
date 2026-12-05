@@ -4,6 +4,10 @@ date: '2004-08-18T09:41:45'
 slug: using-annotation-inheritance-for-testing
 categories:
 - General
+tags:
+- General
+- testng
+- testing
 comments:
 - id: 2198
   author: Jonathan Ellis

@@ -4,6 +4,9 @@ date: '2005-09-10T17:42:26'
 slug: why-unit-tests-are-disappearing
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 4202
   author: Michael

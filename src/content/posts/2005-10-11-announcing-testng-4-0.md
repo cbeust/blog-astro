@@ -4,6 +4,11 @@ date: '2005-10-11T08:38:01'
 slug: announcing-testng-4-0
 categories:
 - Java
+tags:
+- Java
+- testng
+- testing
+- release-notes
 comments:
 - id: 4286
   author: Zsolt

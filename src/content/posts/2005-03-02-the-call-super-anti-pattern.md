@@ -4,6 +4,9 @@ date: '2005-03-02T10:04:37'
 slug: the-call-super-anti-pattern
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 3208
   author: Eric M. Burke
