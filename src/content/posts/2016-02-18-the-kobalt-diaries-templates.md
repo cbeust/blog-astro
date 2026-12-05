@@ -3,8 +3,8 @@ title: 'The Kobalt diaries: templates'
 date: '2016-02-18T20:51:27'
 slug: the-kobalt-diaries-templates
 categories:
-- Kobalt
 - Kotlin
+- Kobalt
 ---
 
 The latest addition to [Kobalt](/kobalt) is [templates](/kobalt/documentation/index.html#templates), also known as "archetypes" in Maven.

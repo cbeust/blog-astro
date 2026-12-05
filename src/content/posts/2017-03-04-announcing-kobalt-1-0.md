@@ -3,8 +3,8 @@ title: Announcing Kobalt 1.0
 date: '2017-03-04T06:56:08'
 slug: announcing-kobalt-1-0
 categories:
-- Kobalt
 - Kotlin
+- Kobalt
 ---
 
 I'm happy to announce the release of [Kobalt 1.0.](/kobalt) Kobalt has been stable for more than a year now but it's finally reached a point where all the features that I wanted to incorporate in a first release are now present. The most recent one is incremental Kotlin compilation from the Kotlin compiler itself. Kobalt already supports incremental builds at the task level (it can determine if a task needs to run and completely skip it if nothing needs to be done) but with Kotlin incremental compilation, build times are dramatically reduced for situations where you have only modified a few files: 

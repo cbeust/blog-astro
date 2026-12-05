@@ -3,11 +3,11 @@ title: 'The Kobalt diaries: testing'
 date: '2016-02-20T10:35:25'
 slug: the-kobalt-diaries-testing
 categories:
-- Kobalt
 - Kotlin
+- Kobalt
 tags:
-- Kobalt
 - Kotlin
+- Kobalt
 - testing
 ---
 
