@@ -4,8 +4,11 @@ date: '2008-03-29T11:05:21'
 slug: test-method-priorities-in-testng
 categories:
 - Java
+- TestNG
 tags:
-- testng
+- Java
+- TestNG
+- testing
 comments:
 - id: 7185
   author: Rafael Naufal

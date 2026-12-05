@@ -3,8 +3,12 @@ title: 'The Kobalt diaries: testing'
 date: '2016-02-20T10:35:25'
 slug: the-kobalt-diaries-testing
 categories:
-- Kobalt
 - Kotlin
+- Kobalt
+tags:
+- Kotlin
+- Kobalt
+- testing
 ---
 
 [Kobalt](/kobalt) automatically detects how to run your tests based on the test dependencies that you declared: 

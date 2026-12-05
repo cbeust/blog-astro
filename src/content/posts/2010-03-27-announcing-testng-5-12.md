@@ -3,7 +3,13 @@ title: Announcing TestNG 5.12
 date: '2010-03-27T12:54:13'
 slug: announcing-testng-5-12
 categories:
-- General
+- Java
+- TestNG
+tags:
+- Java
+- TestNG
+- testing
+- release-notes
 comments:
 - id: 8093
   author: Mohamed Mansour

@@ -3,8 +3,8 @@ title: 'The Kobalt Diaries: Incremental Tasks'
 date: '2016-01-16T18:39:10'
 slug: the-kobalt-diaries-incremental-tasks
 categories:
-- Kobalt
 - Kotlin
+- Kobalt
 ---
 
 One of the recent additions to [Kobalt](/kobalt) is incremental tasks. This is the ability for each build task to be able to check whether it should run or not based on whether something has changed compared to the previous run. Here are a few quick outlines of how this feature works in Kobalt. 

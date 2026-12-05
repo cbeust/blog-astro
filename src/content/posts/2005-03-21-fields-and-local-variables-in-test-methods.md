@@ -4,6 +4,9 @@ date: '2005-03-21T08:55:31'
 slug: fields-and-local-variables-in-test-methods
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 3292
   author: eu

@@ -4,6 +4,11 @@ date: '2004-04-28T02:10:22'
 slug: testng-testing-the-next-generation
 categories:
 - Java
+- TestNG
+tags:
+- Java
+- TestNG
+- testing
 comments:
 - id: 1556
   author: Glen Stampoultzis

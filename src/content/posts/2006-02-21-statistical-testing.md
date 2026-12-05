@@ -4,6 +4,11 @@ date: '2006-02-21T15:57:42'
 slug: statistical-testing
 categories:
 - Java
+- TestNG
+tags:
+- Java
+- TestNG
+- testing
 comments:
 - id: 4893
   author: Piotr Kaminski

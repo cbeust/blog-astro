@@ -4,6 +4,9 @@ date: '2008-03-03T08:45:19'
 slug: tdd-leads-to-an-architectural-meltdown-around-iteration-three
 categories:
 - General
+tags:
+- General
+- testing
 comments:
 - id: 7138
   author: Deepak

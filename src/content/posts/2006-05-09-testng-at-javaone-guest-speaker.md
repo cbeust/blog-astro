@@ -4,6 +4,11 @@ date: '2006-05-09T10:59:44'
 slug: testng-at-javaone-guest-speaker
 categories:
 - Java
+- TestNG
+tags:
+- Java
+- TestNG
+- testing
 comments:
 - id: 5336
   author: Daniel Wintschel

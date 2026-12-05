@@ -3,8 +3,8 @@ title: 'The  Kobalt diaries: profiles'
 date: '2015-11-27T06:41:56'
 slug: the-kobalt-diaries-profiles
 categories:
-- Kobalt
 - Kotlin
+- Kobalt
 ---
 
 When I started thinking about how profiles should work in Kobalt, I realized that the simplest approach I'd like to see in a build tool is defining a boolean variable and having `if` statements in my build file. So that's exactly how Kobalt's profiles are implemented. 

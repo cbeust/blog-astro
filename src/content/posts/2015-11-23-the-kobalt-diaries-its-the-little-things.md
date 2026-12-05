@@ -3,8 +3,8 @@ title: 'The Kobalt diaries: it''s the little things'
 date: '2015-11-23T15:58:11'
 slug: the-kobalt-diaries-its-the-little-things
 categories:
-- Kobalt
 - Kotlin
+- Kobalt
 ---
 
 When I embarked on the ridiculously ambitious goal of [writing a build tool](/kobalt), I had plans to tackle both big problems and small problems. My previous (and probably future) blog post cover the big problems such as performance, plug-in architecture and DSL syntax, but in this post, I'm going to cover a few little things that I was quite happy to finally be able to get from my build tool. 

@@ -4,6 +4,12 @@ date: '2006-02-27T09:32:30'
 slug: announcing-testng-4-6
 categories:
 - Java
+- TestNG
+tags:
+- Java
+- TestNG
+- testing
+- release-notes
 comments:
 - id: 4912
   author: Willem Verstraeten

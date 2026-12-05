@@ -4,6 +4,9 @@ date: '2004-01-23T10:12:47'
 slug: dbunit-doubts
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 988
   author: Keith Sader

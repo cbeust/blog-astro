@@ -4,6 +4,9 @@ date: '2007-02-21T08:31:29'
 slug: upcoming-testing-book
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 6525
   author: Binil

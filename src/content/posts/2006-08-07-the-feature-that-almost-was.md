@@ -4,6 +4,11 @@ date: '2006-08-07T08:44:14'
 slug: the-feature-that-almost-was
 categories:
 - Java
+- TestNG
+tags:
+- Java
+- TestNG
+- testing
 comments:
 - id: 5855
   author: earl

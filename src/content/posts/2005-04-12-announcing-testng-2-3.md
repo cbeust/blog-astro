@@ -4,6 +4,12 @@ date: '2005-04-12T09:55:17'
 slug: announcing-testng-2-3
 categories:
 - Java
+- TestNG
+tags:
+- Java
+- TestNG
+- testing
+- release-notes
 comments:
 - id: 3373
   author: Damien B

@@ -4,6 +4,9 @@ date: '2005-07-19T11:54:54'
 slug: you-can-use-the-debugger-if-you-bring-me-a-shrubbery
 categories:
 - General
+tags:
+- General
+- testing
 comments:
 - id: 3863
   author: Eric M. Burke
