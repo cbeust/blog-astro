@@ -7,7 +7,7 @@ categories:
 - TestNG
 tags:
 - Java
-- testng
+- TestNG
 - testing
 comments:
 - id: 4182
