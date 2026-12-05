@@ -5,7 +5,6 @@ slug: the-kobalt-diaries-android
 categories:
 - Kotlin
 - Kobalt
-- General
 ---
 
 A lot of work has gone into [Kobalt](/kobalt) since I announced its alpha: 

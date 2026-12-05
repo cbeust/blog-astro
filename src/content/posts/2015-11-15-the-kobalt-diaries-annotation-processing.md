@@ -5,7 +5,6 @@ slug: the-kobalt-diaries-annotation-processing
 categories:
 - Kotlin
 - Kobalt
-- General
 ---
 
 I recently added [`apt` support](/kobalt/plug-ins/index.html#apt) to [Kobalt](/kobalt), which is a requirement for a build system these days, and something interesting happened. 
