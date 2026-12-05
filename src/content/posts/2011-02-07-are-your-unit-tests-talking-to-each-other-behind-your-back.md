@@ -4,7 +4,10 @@ date: '2011-02-07T12:11:57'
 slug: are-your-unit-tests-talking-to-each-other-behind-your-back
 categories:
 - General
+- Java
+- TestNG
 tags:
+- Java
 - General
 - testng
 - testing

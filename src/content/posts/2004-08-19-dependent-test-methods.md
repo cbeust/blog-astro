@@ -4,6 +4,7 @@ date: '2004-08-19T10:57:25'
 slug: dependent-test-methods
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

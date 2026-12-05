@@ -4,6 +4,7 @@ date: '2004-08-27T13:46:19'
 slug: more-on-junit-and-multiple-instantiations
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

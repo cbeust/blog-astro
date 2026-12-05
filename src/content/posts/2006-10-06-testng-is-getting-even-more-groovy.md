@@ -4,6 +4,7 @@ date: '2006-10-06T08:34:46'
 slug: testng-is-getting-even-more-groovy
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

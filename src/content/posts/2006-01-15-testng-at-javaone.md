@@ -4,6 +4,7 @@ date: '2006-01-15T18:15:27'
 slug: testng-at-javaone
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

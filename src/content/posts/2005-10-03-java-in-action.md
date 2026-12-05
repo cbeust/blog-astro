@@ -4,6 +4,7 @@ date: '2005-10-03T08:01:28'
 slug: java-in-action
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

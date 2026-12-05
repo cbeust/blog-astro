@@ -4,6 +4,7 @@ date: '2009-04-22T07:28:50'
 slug: advanced-parallel-testing-with-testng-and-data-providers
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

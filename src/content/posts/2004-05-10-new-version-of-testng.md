@@ -4,6 +4,7 @@ date: '2004-05-10T22:38:12'
 slug: new-version-of-testng
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

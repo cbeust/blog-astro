@@ -4,6 +4,7 @@ date: '2005-04-04T10:09:10'
 slug: more-testng-articles
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

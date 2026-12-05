@@ -4,6 +4,7 @@ date: '2005-08-31T14:33:36'
 slug: porting-junit-extensions-to-testng
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

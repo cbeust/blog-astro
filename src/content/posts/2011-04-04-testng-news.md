@@ -4,7 +4,10 @@ date: '2011-04-04T08:57:32'
 slug: testng-news
 categories:
 - General
+- Java
+- TestNG
 tags:
+- Java
 - General
 - testng
 - testing

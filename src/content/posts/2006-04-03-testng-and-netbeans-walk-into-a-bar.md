@@ -4,6 +4,7 @@ date: '2006-04-03T12:37:55'
 slug: testng-and-netbeans-walk-into-a-bar
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

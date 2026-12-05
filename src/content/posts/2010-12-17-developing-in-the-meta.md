@@ -4,7 +4,10 @@ date: '2010-12-17T12:24:13'
 slug: developing-in-the-meta
 categories:
 - General
+- Java
+- TestNG
 tags:
+- Java
 - General
 - testng
 - testing

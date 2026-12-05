@@ -4,6 +4,7 @@ date: '2004-08-06T13:16:03'
 slug: new-testng-now-with-groups-of-groups
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

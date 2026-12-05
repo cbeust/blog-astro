@@ -4,6 +4,7 @@ date: '2005-07-22T06:51:33'
 slug: announcing-the-testng-intellij-plug-in
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

@@ -4,6 +4,7 @@ date: '2009-06-25T09:24:43'
 slug: soft-asserts
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

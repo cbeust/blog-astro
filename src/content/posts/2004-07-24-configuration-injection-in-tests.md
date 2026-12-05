@@ -4,6 +4,7 @@ date: '2004-07-24T18:10:54'
 slug: configuration-injection-in-tests
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

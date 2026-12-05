@@ -4,6 +4,7 @@ date: '2005-03-04T12:33:31'
 slug: rerunning-failed-tests
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

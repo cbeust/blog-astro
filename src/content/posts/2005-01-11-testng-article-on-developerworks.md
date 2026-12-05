@@ -4,6 +4,7 @@ date: '2005-01-11T06:28:24'
 slug: testng-article-on-developerworks
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

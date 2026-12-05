@@ -4,6 +4,7 @@ date: '2005-03-17T10:21:19'
 slug: are-dependent-test-methods-really-evil
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

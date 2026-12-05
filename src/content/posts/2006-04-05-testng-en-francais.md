@@ -4,6 +4,7 @@ date: '2006-04-05T09:42:43'
 slug: testng-en-francais
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

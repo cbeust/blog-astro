@@ -4,6 +4,7 @@ date: '2005-08-15T08:44:34'
 slug: quick-fix-for-junit
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

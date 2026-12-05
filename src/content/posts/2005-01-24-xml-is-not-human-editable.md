@@ -4,6 +4,7 @@ date: '2005-01-24T08:19:28'
 slug: xml-is-not-human-editable
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

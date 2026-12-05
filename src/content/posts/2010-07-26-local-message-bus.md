@@ -4,7 +4,10 @@ date: '2010-07-26T09:09:59'
 slug: local-message-bus
 categories:
 - General
+- Java
+- TestNG
 tags:
+- Java
 - General
 - testng
 - testing

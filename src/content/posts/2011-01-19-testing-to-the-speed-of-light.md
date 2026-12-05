@@ -4,7 +4,10 @@ date: '2011-01-19T10:19:22'
 slug: testing-to-the-speed-of-light
 categories:
 - General
+- Java
+- TestNG
 tags:
+- Java
 - General
 - testng
 - testing

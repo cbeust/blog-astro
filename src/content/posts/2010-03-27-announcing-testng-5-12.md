@@ -4,7 +4,10 @@ date: '2010-03-27T12:54:13'
 slug: announcing-testng-5-12
 categories:
 - General
+- Java
+- TestNG
 tags:
+- Java
 - General
 - testng
 - testing

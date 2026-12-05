@@ -4,6 +4,7 @@ date: '2007-06-14T06:40:31'
 slug: announcing-testng-5-6
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

@@ -4,7 +4,10 @@ date: '2010-08-05T08:41:23'
 slug: announcing-testng-5-13-1
 categories:
 - General
+- Java
+- TestNG
 tags:
+- Java
 - General
 - testng
 - testing

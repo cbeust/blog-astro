@@ -4,7 +4,10 @@ date: '2010-11-02T18:39:10'
 slug: eclipse-and-testng-the-next-next-generation
 categories:
 - General
+- Java
+- TestNG
 tags:
+- Java
 - General
 - testng
 - testing

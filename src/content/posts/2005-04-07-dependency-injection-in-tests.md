@@ -4,6 +4,7 @@ date: '2005-04-07T10:25:33'
 slug: dependency-injection-in-tests
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng

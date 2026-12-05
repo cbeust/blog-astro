@@ -4,6 +4,7 @@ date: '2004-07-08T09:01:47'
 slug: testng-precisions
 categories:
 - Java
+- TestNG
 tags:
 - Java
 - testng
