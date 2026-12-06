@@ -3,7 +3,12 @@ title: Developing in the meta
 date: '2010-12-17T12:24:13'
 slug: developing-in-the-meta
 categories:
-- General
+- Java
+- TestNG
+tags:
+- Java
+- TestNG
+- testing
 comments:
 - id: 8616
   author: Manfred Moser

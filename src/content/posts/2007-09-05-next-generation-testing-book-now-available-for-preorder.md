@@ -4,6 +4,9 @@ date: '2007-09-05T10:52:45'
 slug: next-generation-testing-book-now-available-for-preorder
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 6860
   author: Stephan Schmidt

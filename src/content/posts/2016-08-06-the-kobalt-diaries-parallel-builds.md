@@ -3,8 +3,8 @@ title: 'The Kobalt diaries: Parallel builds'
 date: '2016-08-06T13:09:05'
 slug: the-kobalt-diaries-parallel-builds
 categories:
-- Kobalt
 - Kotlin
+- Kobalt
 ---
 
 ![](https://raw.githubusercontent.com/cbeust/beust-com/master/pics/parallel-build-result.png)

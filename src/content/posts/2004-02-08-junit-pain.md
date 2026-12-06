@@ -4,6 +4,9 @@ date: '2004-02-08T17:45:08'
 slug: junit-pain
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 1109
   author: Tim Downey

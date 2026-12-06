@@ -1,4 +1,5 @@
 ---
+import { tagSlug } from "@/utils/tags";
 import { Image } from "astro:assets";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import About from "@/components/global/About.astro";
@@ -87,7 +88,7 @@ const basePath = import.meta.env.BASE_URL.replace(/\/$/, "");
                     .filter((t: string) => t.toLowerCase() !== 'uncategorized')
                     .map((tag: string) => (
                       <a
-                        href={`${basePath}/tags/${tag}`}
+                        href={`${basePath}/tags/${tagSlug(tag)}`}
                         class="bg-base-200 hover:bg-base-300 hover:text-[#0071BB] text-base-700 px-2.5 py-1 rounded-full text-[11px] font-medium border border-base-300 transition"
                       >
                         #{tag}

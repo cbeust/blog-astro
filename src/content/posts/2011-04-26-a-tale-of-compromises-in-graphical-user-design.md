@@ -5,6 +5,10 @@ slug: a-tale-of-compromises-in-graphical-user-design
 categories:
 - Java
 - TestNG
+tags:
+- Java
+- TestNG
+- testing
 comments:
 - id: 8903
   author: Matthew Hall

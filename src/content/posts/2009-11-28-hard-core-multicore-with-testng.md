@@ -4,6 +4,11 @@ date: '2009-11-28T10:05:49'
 slug: hard-core-multicore-with-testng
 categories:
 - Java
+- TestNG
+tags:
+- Java
+- TestNG
+- testing
 comments:
 - id: 7959
   author: Davide

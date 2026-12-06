@@ -4,6 +4,9 @@ date: '2009-11-07T13:41:10'
 slug: should-programming-languages-support-unit-testing-natively
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 7934
   author: Michael

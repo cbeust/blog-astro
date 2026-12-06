@@ -4,6 +4,11 @@ date: '2005-09-30T13:32:41'
 slug: a-date-in-heaven-testng-and-beanshell
 categories:
 - Java
+- TestNG
+tags:
+- Java
+- TestNG
+- testing
 comments:
 - id: 4274
   author: Jim White

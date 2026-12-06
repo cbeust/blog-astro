@@ -4,6 +4,9 @@ date: '2007-02-07T10:15:10'
 slug: more-testing-doesnt-mean-less-debugging
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 6510
   author: ErikFK

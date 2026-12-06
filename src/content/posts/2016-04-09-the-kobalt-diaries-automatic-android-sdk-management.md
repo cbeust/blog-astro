@@ -3,8 +3,8 @@ title: 'The Kobalt diaries: Automatic Android SDK management'
 date: '2016-04-09T04:58:29'
 slug: the-kobalt-diaries-automatic-android-sdk-management
 categories:
-- Kobalt
 - Kotlin
+- Kobalt
 ---
 
 ![](https://raw.githubusercontent.com/cbeust/beust-com/master/pics/sdk-manager.png) **The dreaded SDK Manager**

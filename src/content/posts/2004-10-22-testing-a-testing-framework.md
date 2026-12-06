@@ -4,6 +4,11 @@ date: '2004-10-22T10:31:26'
 slug: testing-a-testing-framework
 categories:
 - Java
+- TestNG
+tags:
+- Java
+- TestNG
+- testing
 comments:
 - id: 2648
   author: Robert Watkins

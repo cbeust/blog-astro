@@ -4,6 +4,11 @@ date: '2008-01-31T09:44:42'
 slug: testng-and-scala
 categories:
 - Java
+- TestNG
+tags:
+- Java
+- TestNG
+- testing
 comments:
 - id: 7110
   author: Andres Almiray

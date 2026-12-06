@@ -3,9 +3,8 @@ title: 'The Kobalt diaries:  Android'
 date: '2015-11-04T17:33:25'
 slug: the-kobalt-diaries-android
 categories:
-- General
-- Kobalt
 - Kotlin
+- Kobalt
 ---
 
 A lot of work has gone into [Kobalt](/kobalt) since I announced its alpha: 

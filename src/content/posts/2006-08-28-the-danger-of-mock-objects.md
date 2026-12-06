@@ -4,6 +4,9 @@ date: '2006-08-28T07:19:18'
 slug: the-danger-of-mock-objects
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 5904
   author: Erik

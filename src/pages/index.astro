@@ -1,4 +1,5 @@
 ---
+import { tagSlug } from "@/utils/tags";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import About from "@/components/global/About.astro";
 import TopEntries from "@/components/global/TopEntries.astro";
@@ -45,7 +46,7 @@ const basePath = import.meta.env.BASE_URL.replace(/\/$/, "");
           </span>
           {tags.map((tag) => (
             <a
-              href={`${basePath}/tags/${tag}`}
+              href={`${basePath}/tags/${tagSlug(tag)}`}
               class="text-xs font-medium text-base-800 hover:text-[#0071BB] bg-base-200 hover:bg-base-300 px-3 py-1 rounded-full border border-base-300 transition"
             >
               #{tag}
@@ -90,7 +91,7 @@ const basePath = import.meta.env.BASE_URL.replace(/\/$/, "");
                           .filter((t: string) => t.toLowerCase() !== 'uncategorized')
                           .map((tag: string, i: number, arr: string[]) => (
                             <>
-                              <a href={`${basePath}/tags/${tag}`} class="text-[#0071BB] hover:underline">
+                              <a href={`${basePath}/tags/${tagSlug(tag)}`} class="text-[#0071BB] hover:underline">
                                 {tag}
                               </a>
                               {i < arr.length - 1 ? ", " : ""}

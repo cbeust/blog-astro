@@ -4,6 +4,11 @@ date: '2006-10-18T11:03:17'
 slug: annotation-transformers-in-java
 categories:
 - Java
+- TestNG
+tags:
+- Java
+- TestNG
+- testing
 comments:
 - id: 6082
   author: Kasper Nielsen

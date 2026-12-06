@@ -4,6 +4,11 @@ date: '2005-03-28T10:14:14'
 slug: announcing-the-testng-eclipse-plug-in
 categories:
 - Java
+- TestNG
+tags:
+- Java
+- TestNG
+- testing
 comments:
 - id: 3310
   author: 'Confluence: Gonzo'

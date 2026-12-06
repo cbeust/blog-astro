@@ -4,6 +4,9 @@ date: '2004-09-28T06:58:39'
 slug: ant-make-and-tests-same-fight
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 2535
   author: Ken Richard

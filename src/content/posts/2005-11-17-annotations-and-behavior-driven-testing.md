@@ -4,6 +4,9 @@ date: '2005-11-17T08:00:01'
 slug: annotations-and-behavior-driven-testing
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 4411
   author: Noah

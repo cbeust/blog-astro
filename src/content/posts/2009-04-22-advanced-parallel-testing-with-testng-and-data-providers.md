@@ -3,7 +3,12 @@ title: Advanced parallel testing with TestNG and data providers
 date: '2009-04-22T07:28:50'
 slug: advanced-parallel-testing-with-testng-and-data-providers
 categories:
-- Uncategorized
+- Java
+- TestNG
+tags:
+- Java
+- TestNG
+- testing
 comments:
 - id: 7777
   author: Karthik Krishnan

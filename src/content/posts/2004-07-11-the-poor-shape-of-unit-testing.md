@@ -4,6 +4,9 @@ date: '2004-07-11T08:19:00'
 slug: the-poor-shape-of-unit-testing
 categories:
 - Java
+tags:
+- Java
+- testing
 comments:
 - id: 1760
   author: Jason Carreira
