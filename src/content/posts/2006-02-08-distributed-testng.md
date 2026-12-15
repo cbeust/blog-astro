@@ -256,4 +256,105 @@ comments:
   replies: []
 ---
 
-And I thought na
+And I thought naïvely that nobody would notice the mysterious "Distributed TestNG" mention in the [TestNG 4.5 change log](/posts/announcing-testng-4-5)...  Well, quite a few people took notice and asked for precisions, so here goes.
+
+First of all, the reason why I didn't advertise this feature more is because it's still a work in progress and it's missing at least one feature that I think needs to be implemented before it can be released in beta form (see the bottom of this post).
+
+Here is the email I sent to `testng-dev` last month when I requested some feedback from the developers.  If you are interested in this topic, please read [the original thread and the responses it generated](http://groups.google.com/group/testng-dev/tree/browse_frm/thread/681a266e630acae3/0ac2f565bd8df866?rnum=1&q=distributed+testng&_done=/group/testng-dev/browse_frm/thread/681a266e630acae3/0ac2f565bd8df866?q=distributed+testng&rnum=1&#do) and let us know!
+
+From: **Cédric Beust**  
+Date: **Sun, 1 Jan 2006 09:30:29 -0800**  
+Subject: **Announcing Distributed TestNG**
+
+More and more people have asked me for this feature these past months and I finally found some time to take a serious shot at it, and I was quite surprised to see that it came along very well.  Here is how it works.
+
+Please keep in mind that there are many open issues (listed below), and I'm emailing testng-dev first in order to gather some feedback on these issues before announcing it on testng-users, so a lot of this is still in flux, but the good news is:  the implementation works, and it's now just a matter of packaging it nicely.
+
+**Overview**
+
+The idea is to be able to distribute your tests across several slave machines in order to accelerate the overall execution time.  In order to achieve this, you can now launch TestNG in "slave" mode on a remote machine by specifying a port:
+
+```text
+java org.testng.TestNG -slave 5150
+```
+
+At which point, TestNG will just sit and wait for incoming connections.
+
+Once you have launched all the slaves that you need, you declare them in a properties file:
+
+```text
+# hosts.properties
+testng.hosts=terra:5150 arkonis:5151
+```
+
+And you launch the "master" version of TestNG by passing it this host file:
+
+```text
+java org.testng.TestNG -hostfile hosts.properties testng1.xml testng2.xml ...
+```
+
+The tests will then be dispatched randomly to the various hosts until they have all run.  All the results will be collected and presented in the usual HTML format (with the addition that these results will include the remote host they ran on).
+
+Right now, two dispatch strategies are supported:  `per-test` or `per-suite` (the default).
+
+By default, each suite (each `testng.xml` file) will be sent to a remote host in its entirety.  If you need a finer granularity, you can add the following to your `hosts.properties`:
+
+```text
+# hosts.properties
+testng.strategy=test
+```
+
+In this case, TestNG will parse all your `testng.xml` files, collect all the `<test>` stanzas and they will be sent individually to each remote host and then returned after they have run.
+
+**Great, what do I need to do to use this?**
+
+If you want to take advantage of distribution, there is only one little gotcha you need to be aware of:  your tests need to be static-friendly.
+
+Since the slaves run in the same JVM for maximum performance, you need to make sure that the static part of your tests (if any) is correctly initialized.  For example, if you run this test twice in a row remotely:
+
+```java
+public class T {
+  public static int m_count = 0;
+
+  @Test
+  public void f() {
+    m_count++;
+    assertEquals(1, m_count);
+  }
+}
+```
+
+... the second time will fail because `m_count` will have kept its value after the first run.
+
+Instead, you need to move the initialization in a `@Configuration` method:
+
+```java
+public class T {
+  public static int m_count = 0;
+
+  @Configuration(beforeSuite = true) // or beforeTest, or after
+  public void init() {
+    m_count = 0;
+  }
+
+  @Test
+  public void f() {
+    m_count++;
+    assertEquals(1, m_count);
+  }
+}
+```
+
+The current code in CVS implements everything explained above.  You can find an example `hosts.properties` in `test/` and also `master.bat` and `slave.bat` that are convenience scripts to launch the various instances of Distributed TestNG.  Please try it and let me know what you think.
+
+Here are some of the open issues that I'd like to get some feedback on:
+
+  * Terminology:  master / slaves?  Any other suggestion?  (not a big fan of these names right now)
+  * Specify the list of slaves in a .properties file?  In `testng.xml`?  In another XML file?  Allow for an `ISlaveProvider` so that hosts can be dynamically added with a plug-in?
+  * Slaves can only receive one connection right now, but I am thinking of moving to `java.nio` and allow multiple connections so they can be shared by several developers.  The idea is for an entire team to share the same `hosts.properties` and so potentially, different masters could hit the same slave.
+  * Follow-up question:  should multi-connection slaves be sequential or multi-threaded?  Should this be configurable per-slave?
+  * A master could be restricted to certain slaves.  All masters share the same properties file but only access a subset of them (would minimize slave-thrashing because of developers on the same team running all the tests at the same time).  How could we specify this?  Regular expression?  `ISlaveFilter`?
+
+The current version of TestNG (4.5) contains a working implementation of these features.  It is still considered work in progress because I haven't implemented classloading on the slaves, so the only way you can load a different test of classes in the slaves (for example after a new check-in) is by killing the process.  A simple strategy could be that when a slave becomes idle for more than a few minutes, it unloads all its classes.
+
+Please let me know what you think and how useful you think this feature would be to you...
